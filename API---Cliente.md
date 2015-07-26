@@ -12,4 +12,4 @@ http://www.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=1
 
 Recuperando os dados de um cliente.
 
-http://www.winnersdesenvolvimento.com.br/api/client/{id do cliente}/?email=seu@email.com&senha=123456
+http://www.winnersdesenvolvimento.com.br/api/client/{id_do_cliente}/?email=seu@email.com&senha=123456
