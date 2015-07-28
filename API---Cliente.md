@@ -24,4 +24,4 @@ Parâmetros
 * sobrenome *
 * email *
 * senha 
-* data de nascimento, formato (YYYY-MM-DD)
+* data_de_nascimento, formato (YYYY-MM-DD)
