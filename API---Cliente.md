@@ -20,8 +20,10 @@ http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=1
 
 Parâmetros
 
-* nome *
-* sobrenome *
+* nome1 *
+* nome2 *
 * email *
+* documento1
+* documento2
 * senha 
 * data_de_nascimento, formato (YYYY-MM-DD)
