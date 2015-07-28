@@ -14,6 +14,9 @@ http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=1
 
 http://api.winnersdesenvolvimento.com.br/api/client/{id_do_cliente}/?email=seu@email.com&senha=123456
 
+### Recuperando todos os clientes (GET)
+http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=123456
+
 ### Adicionando novos clientes (POST)
 
 http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=123456
