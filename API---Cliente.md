@@ -10,6 +10,18 @@ Exemplo
 
 http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=123456
 
-Recuperando os dados de um cliente.
+### Recuperando os dados de um cliente (GET)
 
 http://api.winnersdesenvolvimento.com.br/api/client/{id_do_cliente}/?email=seu@email.com&senha=123456
+
+### Adicionando novos clientes (POST)
+
+http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=123456
+
+Parâmetros
+
+* nome *
+* sobrenome *
+* email *
+* senha 
+* data de nascimento, formato (YYYY-MM-DD)
