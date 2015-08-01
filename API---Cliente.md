@@ -45,3 +45,25 @@ Parâmetros
 * data_de_nascimento, formato (YYYY-MM-DD)
 
 **Resposta:** JSON com os dados inseridos.
+
+### Editando clientes (PUT)
+
+http://api.winnersdesenvolvimento.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456
+
+Parâmetros
+
+* nome1 
+* nome2 
+* email 
+* documento1
+* documento2
+* senha 
+* data_de_nascimento, formato (YYYY-MM-DD)
+
+**Resposta:** JSON com os dados atualizados.
+
+### Removendo clientes (DELETE)
+
+http://api.winnersdesenvolvimento.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456
+
+**Resposta:** JSON com o resultado da operação.
