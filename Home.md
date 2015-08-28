@@ -1,1 +1,1 @@
-Welcome to the winners wiki!
+Seja bem vindo a Wiki, do projeto Winners OpenSource, aqui você vai encontrar a documentação do projeto, tais como funcionalidades, e controllers.
