@@ -1,4 +1,4 @@
-# Desenvolvimento de E-commerce
+Explicação de como criar o e-commerce com o Winners OpenSource
 
 Com a nossa plataforma você consegue desenvolver vários e-commerces utilizando a mesma base, definindo layouts diferentes para cada um.
 
