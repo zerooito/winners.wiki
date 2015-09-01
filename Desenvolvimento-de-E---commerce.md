@@ -11,3 +11,7 @@ https://github.com/reginaldojunior/winners/blob/development/app/Config/Domain/xb
 Após criado o arquivo domínio da loja, você vai ter que criar o controller dando o nome do que você colocou na configuração e herdando a classe LojaController.php essa classe tem todas as funções pré-configuradas, exemplo, addCart, cart, checkout e etc... Cada função dessa retorna as variáveis necessárias para que a loja funcione.
 
 Os nomes de todas as funções desse controller é em inglês e você pode colocar o padrão que quiser no arquivo configuração.
+
+Loja exemplo.
+
+http://www.xbrand.com.br
