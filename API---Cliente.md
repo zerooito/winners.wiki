@@ -32,7 +32,7 @@ Parâmetros
 
 ### Adicionando novos clientes (POST)
 
-http://api.winnersdesenvolvimento.com.br/api/client/?email=seu@email.com&senha=123456
+http://api.ciawn.com.br/api/client/?email=seu@email.com&senha=123456
 
 Parâmetros
 
@@ -48,7 +48,7 @@ Parâmetros
 
 ### Editando clientes (PUT)
 
-http://api.winnersdesenvolvimento.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456
+http://api.ciawn.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456
 
 Parâmetros
 
