@@ -1,3 +1,1 @@
 Seja bem vindo a Wiki, do projeto Winners OpenSource, aqui você vai encontrar a documentação do projeto, tais como funcionalidades, e controllers.
-
-`<form method='post' action='https://www.moip.com.br/Process.do'> <input type='hidden' name='method' value='donation'/> <input type='hidden' name='donation_id' value='8232'/> <input type='hidden' name='type' value='2'/> <input type='image' name='submit' src='https://static.moip.com.br/imgs/buttons/bt_doar_c02_e04.png' alt='upload blog in server' border='0' /> </form>`
