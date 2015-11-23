@@ -64,6 +64,6 @@ Parâmetros
 
 ### Removendo clientes (DELETE)
 
-`http://www.winnersdesenvolvimento.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456`
 
 **Resposta:** JSON com o resultado da operação.
