@@ -24,7 +24,7 @@ Exemplo
 **Resposta:** JSON com todos os parentes cadastrados para aquele cliente
 
 ### Recuperando parente pelo login e senha (POST)
-http://api.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456`
 
 Parâmetros
 * login *
@@ -34,7 +34,7 @@ Parâmetros
 
 ### Adicionando novos parentes (POST)
 
-http://api.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456`
 
 Parâmetros
 
