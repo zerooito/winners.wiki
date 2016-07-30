@@ -8,21 +8,21 @@ Para autenticação do seu usuário você deve passar o seu email e senha como p
 
 Exemplo
 
-`http://www.ciawn.com.br/api/client/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/?token=seutoken`
 
 ### Recuperando os dados de um cliente (GET)
 
-`http://www.ciawn.com.br/api/client/{id_do_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/{id_do_cliente}/?token=seutoken`
 
 **Resposta:** JSON com os dados do cliente passado na url
 
 ### Recuperando todos os clientes (GET)
-`http://www.ciawn.com.br/api/client/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/?token=seutoken`
 
 **Resposta:** JSON com todos os clientes cadastrados na sua conta
 
 ### Recuperando cliente pelo e-mail e senha (POST)
-`http://www.ciawn.com.br/api/client/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/?token=seutoken`
 
 Parâmetros
 * email *
@@ -32,7 +32,7 @@ Parâmetros
 
 ### Adicionando novos clientes (POST)
 
-`http://www.ciawn.com.br/api/client/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/?token=seutoken`
 
 Parâmetros
 
@@ -48,7 +48,7 @@ Parâmetros
 
 ### Editando clientes (PUT)
 
-`http://www.ciawn.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/{id_cliente}/?token=seutoken`
 
 Parâmetros
 
@@ -64,6 +64,6 @@ Parâmetros
 
 ### Removendo clientes (DELETE)
 
-`http://www.ciawn.com.br/api/client/{id_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/client/{id_cliente}/?token=seutoken`
 
 **Resposta:** JSON com o resultado da operação.
