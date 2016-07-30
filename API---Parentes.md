@@ -10,21 +10,21 @@ Para autenticação do seu usuário você deve passar o seu email e senha como p
 
 Exemplo
 
-`http://www.ciawn.com.br/api/parent/{id_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_cliente}/?token=seutoken`
 
 ### Recuperando os dados de um parente (GET)
 
-`http://www.ciawn.com.br/api/parent/{id_do_cliente}/{id_do_parente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/{id_do_parente}/?token=seutoken`
 
 **Resposta:** JSON com os dados do parente passado na url
 
 ### Recuperando todos os parentes, de acordo com um cliente administrador (GET)
-`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?token=seutoken
 
 **Resposta:** JSON com todos os parentes cadastrados para aquele cliente
 
 ### Recuperando parente pelo login e senha (POST)
-`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?token=seutoken`
 
 Parâmetros
 * login *
@@ -34,7 +34,7 @@ Parâmetros
 
 ### Adicionando novos parentes (POST)
 
-`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_do_cliente}/?token=seutoken`
 
 Parâmetros
 
@@ -46,7 +46,7 @@ Parâmetros
 
 ### Editando parentes (PUT)
 
-`http://www.ciawn.com.br/api/parent/{id_cliente}/{id_parente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_cliente}/{id_parente}/?token=seutoken`
 
 Parâmetros
 
@@ -58,6 +58,6 @@ Parâmetros
 
 ### Removendo parentes (DELETE)
 
-`http://www.ciawn.com.br/api/parent/{id_cliente}/{id_parente}/?email=seu@email.com&senha=123456`
+`http://www.ciawn.com.br/api/parent/{id_cliente}/{id_parente}/?token=seutoken`
 
 **Resposta:** JSON com o resultado da operação.
