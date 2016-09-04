@@ -13,3 +13,7 @@
 # Excluir Produtos
 
 Na listagem cada produto tem um botão de excluir, todos os itens são desativados, porém ainda ficam registrados no banco de dados.
+
+# Importação de Produtos
+
+A importação de produtos é feita atráves de filas, a planilha sobe atráves de uma função de upload e grava na tabela "queue_products" para ser importada por tempo então o cron vai processar essa fila.
