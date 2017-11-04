@@ -1,6 +1,4 @@
-# Instalando
-
-Antes de tudo você precisa ter algumas pendências instaladas na sua máquina, sendo elas, PHP, Apache e MySQL.
+Antes de tudo você precisa ter algumas pendências instaladas na sua máquina, sendo elas, PHP, Apache e MySQL e Composer.
 
 Depois que estas pendências estão instaladas, faça o download do código mais recente em [Releases](https://github.com/reginaldojunior/winners/releases) com download feito descompacte o zip na pasta da sua aplicação, por exemplo "/var/www/" ou "C:/xampp/htdocs/". 
 
@@ -32,3 +30,14 @@ Com isso, sua conexão com o banco de dados já está feita, agora rode o 'compo
 A mais simples e recomendada apenas no ambiente de desenvolvimento em linux ou ambiente similiares, é utilizar o servidor do próprio php. Para isso, navegue pelo terminal até a pasta raiz do projeto e entre em app/webroot. Dentro de webroot rode 'php -S localhost:8000' com isso você já consegue acessar através do seu navegador e fazer os testes necessários.
 
 A outra é recomendada para ambientes windows ou ambientes de produção que é configurando um virtual host para sua máquina local. Para saber como configurar um virtual host veja este artigo [Configurando Virtual Hosts no Windows](https://www.emersoncarvalho.com/configurando-virtual-hosts-no-windows/) ou [Como configurar Apache Virtual Hosts no Ubuntu 14.04 LTS](https://www.digitalocean.com/community/tutorials/como-configurar-apache-virtual-hosts-no-ubuntu-14-04-lts-pt)
+
+## Observações
+
+Talvez seja necessário configurar as permissões de escrita para as seguintes pastas.
+
+* app/tmp/cache/models
+* app/tmp/cache/persistent
+* app/tmp/logs
+* app/webroot/uploads/banner
+* app/webroot/uploads/produto
+* app/webroot/uploads/venda
